@@ -1,0 +1,18 @@
+/**
+ * Biến màu & typography — chỉnh một nơi để đổi theme toàn site.
+ */
+:root {
+  --color-primary: #1552a1;
+  --color-primary-dark: #0f3d78;
+  --color-accent-brick: #b22222;
+  --color-bg-page: #f0f2f5;
+  --color-bg-card: #ffffff;
+  --color-text: #1a1a1a;
+  --color-text-muted: #5c6370;
+  --color-border: #d8dde6;
+  --shadow-card: 0 8px 28px rgba(21, 82, 161, 0.12);
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --font-sans: "Inter", "Segoe UI", system-ui, sans-serif;
+  --sidebar-width: 260px;
+}

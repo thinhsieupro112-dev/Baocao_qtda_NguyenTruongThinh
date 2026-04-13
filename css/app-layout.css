@@ -1,0 +1,156 @@
+/**
+ * Bố cục dashboard: sidebar + vùng nội dung.
+ */
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+@media (min-width: 960px) {
+  .app-shell {
+    flex-direction: row;
+  }
+}
+
+.app-sidebar {
+  background: var(--color-primary);
+  color: #fff;
+  padding: 1.25rem 0;
+  flex-shrink: 0;
+}
+
+@media (min-width: 960px) {
+  .app-sidebar {
+    width: var(--sidebar-width);
+    min-height: 100vh;
+    position: sticky;
+    top: 0;
+    align-self: flex-start;
+  }
+}
+
+.app-sidebar__brand {
+  padding: 0 1rem 1rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+  margin-bottom: 0.5rem;
+}
+
+.app-sidebar__brand strong {
+  display: block;
+  font-size: 0.95rem;
+}
+
+.app-sidebar__brand small {
+  opacity: 0.85;
+  font-size: 0.75rem;
+}
+
+.app-nav {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.app-nav a {
+  display: block;
+  padding: 0.65rem 1.25rem;
+  color: rgba(255, 255, 255, 0.9);
+  text-decoration: none;
+  font-size: 0.9rem;
+  border-left: 3px solid transparent;
+}
+
+.app-nav a:hover,
+.app-nav a.is-active {
+  background: rgba(255, 255, 255, 0.1);
+  border-left-color: #fff;
+}
+
+.app-main {
+  flex: 1;
+  padding: 1.25rem 1.5rem 2rem;
+  max-width: 1100px;
+  width: 100%;
+}
+
+.app-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 1.25rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.app-header h1 {
+  margin: 0;
+  font-size: 1.35rem;
+}
+
+.btn-ghost {
+  padding: 0.45rem 0.85rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background: #fff;
+  cursor: pointer;
+}
+
+.btn-ghost:hover {
+  background: #f5f7fa;
+}
+
+.view-placeholder {
+  padding: 1rem;
+  background: var(--color-bg-card);
+  border-radius: var(--radius-md);
+  border: 1px dashed var(--color-border);
+}
+
+.view-placeholder h2 {
+  margin-top: 0;
+  font-size: 1.1rem;
+}
+
+.view-placeholder ul {
+  margin: 0;
+  padding-left: 1.2rem;
+  color: var(--color-text-muted);
+  font-size: 0.9rem;
+}
+
+.app-footer {
+  margin-top: 2rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--color-border);
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+  line-height: 1.55;
+  max-width: 720px;
+}
+
+.app-footer strong {
+  color: var(--color-text);
+}
+
+.app-footer code {
+  font-size: 0.78rem;
+  background: #f0f2f6;
+  padding: 0.1rem 0.35rem;
+  border-radius: 4px;
+}
+
+.app-footer ul {
+  margin: 0.5rem 0 0;
+  padding-left: 1.1rem;
+}
+
+.app-footer kbd {
+  font-size: 0.75rem;
+  padding: 0.1rem 0.35rem;
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+  background: #f5f7fa;
+}

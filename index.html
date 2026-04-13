@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hệ thống BCTT &amp; KLTN — HCMUTE</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/login.css" />
+    <link rel="stylesheet" href="css/new-theme.css" />
+  </head>
+  <body class="theme-auth-page theme-auth-page--compact">
+    <main class="theme-login-screen">
+      <section class="theme-login-card login-card" aria-label="Đăng nhập hệ thống">
+        <div class="theme-login-brand">
+          <img src="assets/ute-logo.png" alt="Logo HCMUTE" class="theme-login-brand__logo" />
+        </div>
+
+        <h1 class="theme-login-title">HỆ THỐNG QUẢN LÝ KHOÁ LUẬN TỐT NGHIỆP</h1>
+        <p class="theme-login-subtitle">TRƯỜNG ĐH CÔNG NGHỆ KỸ THUẬT TP.HCM</p>
+
+        <div class="theme-login-divider">ĐĂNG NHẬP</div>
+
+        <form id="form-login" novalidate>
+          <div class="theme-field theme-field--floating theme-field--tight">
+            <input id="email" name="email" type="email" autocomplete="username" placeholder=" " required />
+            <label for="email">Tên đăng nhập</label>
+          </div>
+
+          <div class="theme-field theme-field--floating theme-field--tight">
+            <input id="password" name="password" type="password" autocomplete="current-password" placeholder=" " required />
+            <label for="password">Mật khẩu</label>
+          </div>
+
+          <button type="submit" class="btn-primary theme-btn-primary theme-login-btn" id="btn-login">Đăng nhập</button>
+          <button type="button" class="btn-secondary theme-login-btn theme-login-btn--secondary" id="btn-login-school-mail">
+            Đăng nhập bằng mail trường
+          </button>
+        </form>
+
+        <div id="login-error" class="login-error" role="alert"></div>
+      </section>
+    </main>
+
+    <script src="https://accounts.google.com/gsi/client" async defer></script>
+    <script type="module" src="js/pages/login-page.js"></script>
+  </body>
+</html>
